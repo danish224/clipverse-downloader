@@ -18,9 +18,8 @@ The configured installer target is **Windows x64 (NSIS)**. The repository provid
 Install Git, Node.js 22.12 or newer, and npm. Install the media tools above for metadata and downloads. In PowerShell, run the following and paste the repository's HTTPS clone URL from GitHub's **Code** menu when prompted. If you already have the source, open a terminal in the folder containing `package.json` and start at `npm ci`.
 
 ```powershell
-git clone (Read-Host "Paste the repository HTTPS clone URL") clipverse-downloader
+git clone [(Read-Host "Paste the repository HTTPS clone URL") clipverse-downloader](https://github.com/danish224/clipverse-downloader.git)
 cd clipverse-downloader
-npm ci
 npm run dev
 ```
 
